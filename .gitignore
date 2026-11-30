@@ -1,0 +1,13 @@
+# Local configuration (database credentials)
+config.local.php
+
+# User uploads (keep the folders, ignore the files)
+uploads/*/*
+!uploads/*/.gitkeep
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
